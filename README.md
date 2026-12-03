@@ -67,17 +67,23 @@ This repository contains my coursework for the I4-AMS-B: Artificial Intelligence
 - Trained and evaluated neural networks using MNIST and CIFAR-10 datasets.
 - Analyzed model accuracy and generalization performance.
 
-
 **Files**
 - `TP4_Optimization.ipynb`
 
 ### Week 5: TBD
 
 **Topics and Activities**
-- TBD
+- Studied CNN architecture and inductive bias.
+- Implemented the LeNet-5 architecture using PyTorch.
+- Practiced convolutional layers, max pooling, and fully connected layers.
+- Compared MLP and CNN performance using the CIFAR-10 dataset.
+- Experimented with image shifts and pixel permutations.
+- Analyzed model accuracy and the effects of spatial information on image classification.
 
 **Files**
-- TBD
+- `TP5_CNN_e20230912.ipynb`
+- `TP5_CNN_LeNet.ipynb`
+- `TP5 Homework.pdf`
 
 ### Week 6: TBD
 
