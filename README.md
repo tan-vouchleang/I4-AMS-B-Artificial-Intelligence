@@ -70,7 +70,7 @@ This repository contains my coursework for the I4-AMS-B: Artificial Intelligence
 **Files**
 - `TP4_Optimization.ipynb`
 
-### Week 5: TBD
+### Week 5:  Convolutional Neural Networks (CNNs)
 
 **Topics and Activities**
 - Studied CNN architecture and inductive bias.
