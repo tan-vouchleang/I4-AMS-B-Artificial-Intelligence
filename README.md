@@ -85,10 +85,18 @@ This repository contains my coursework for the I4-AMS-B: Artificial Intelligence
 - `TP5_CNN_LeNet.ipynb`
 - `TP5 Homework.pdf`
 
-### Week 6: TBD
+### Week 6: Transfer Learning CNN
 
 **Topics and Activities**
-- TBD
+- Studied Transfer Learning and its applications in image classification.
+- Worked with the Food101 dataset to recognize and classify food images into 20 selected classes.
+- Built and trained a TinyVGG model from scratch.
+- Applied ResNet-50 and EfficientNet-B0 using Feature Extraction and Fine-tuning.
+- Compared different models based on Accuracy, Macro-F1, training time, and inference speed.
+- Evaluated model performance using classification reports and confusion matrices.
+- Analyzed the advantages and disadvantages of each model.
+- Identified the best-performing model based on experimental results.
 
 **Files**
-- TBD
+- `topic1_food101_recognition.ipynb`
+- `TP06_Transfer_Learning_CNN.pdf`
