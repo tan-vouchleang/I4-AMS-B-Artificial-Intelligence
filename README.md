@@ -100,3 +100,5 @@ This repository contains my coursework for the I4-AMS-B: Artificial Intelligence
 **Files**
 - `topic1_food101_recognition.ipynb`
 - `TP06_Transfer_Learning_CNN.pdf`
+- `TP06_Food101_Slides_tex.pdf`
+- `TP06_Food101_Transfer_Learning.ipynb`
