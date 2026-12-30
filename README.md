@@ -102,3 +102,17 @@ This repository contains my coursework for the I4-AMS-B: Artificial Intelligence
 - `TP06_Transfer_Learning_CNN.pdf`
 - `TP06_Food101_Slides_tex.pdf`
 - `TP06_Food101_Transfer_Learning.ipynb`
+
+### Week 7: Object Detection with YOLO
+
+**Topics and Activities**
+- Studied YOLO11 and its applications in object detection.
+- Prepared and explored a vehicle detection dataset.
+- Trained a custom YOLO11n model using transfer learning.
+- Evaluated model performance using Precision, Recall, and mAP.
+- Analyzed confusion matrices and vehicle detection results.
+- Visualized predictions on test images.
+
+**Files**
+- `TP07_Exercise5_e20230912.ipynb`
+- `TP_07_AI.pdf`
